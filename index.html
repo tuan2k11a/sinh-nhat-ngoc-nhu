@@ -13,7 +13,12 @@ Thời gian vừa rồi chắc không dễ với Như. Tui không biết nói g�
 Tuổi mới, chúc Như nhiều sức khoẻ, học tập thuận lợi, và được sống thoải mái, đúng ý mình.
 
 Cần gì thì cứ nói, tui vẫn ở đây.`;
-const ANH = ["IMG20250913094655_02 1.jpg","IMG20251222112844.jpg","IMG20260207150628.jpg","như.png"];
+const ANH = ["IMG20250913094655_02 1.jpg","IMG20251222112844.jpg","IMG20260207150628.jpg","như.png"] fetch('https://api.github.com/repos/tuan2k11a/sinh-nhat-ngoc-nhu/contents/')
+  .then(r=>r.json()).then(ds=>ds.forEach(f=>{
+    if(!/\.(jpe?g|png|webp)$/i.test(f.name))return;
+    const u=encodeURIComponent(f.name),im=new Image();
+    im.onload=()=>photos.push(u);im.src=u;
+  }));;
 const ICON = ["🐉","🐲","🎂","🎉","🎈","💖","✨"];
 const CHU = ["Happy Birthday!","Chúc mừng sinh nhật","Tuổi mới vui vẻ","Luôn hạnh phúc nhé","Rồng con hoá rồng lớn 🐉"];
 const NHAC = "nhac.mp3"; 
