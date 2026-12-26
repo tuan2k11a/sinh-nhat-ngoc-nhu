@@ -34,14 +34,15 @@ body{height:100vh;height:100dvh;overflow:hidden;background:radial-gradient(circl
 #env.open .seal{opacity:0}
 #env.open #note{transform:translateY(-48%)}
 #hint{position:fixed;bottom:8%;width:100%;text-align:center;color:#fff;font-size:24px;z-index:5}
-#letter{position:fixed;z-index:6;width:min(90vw,480px);max-height:82vh;max-height:82dvh;overflow:auto;background:radial-gradient(circle,#fffdf8 60%,#fbeede);border-radius:14px;padding:46px 30px 60px;box-shadow:0 20px 60px #000a,inset 0 0 0 8px #fffdf8,inset 0 0 0 10px #e7b7a8;display:none;animation:pop .7s;color:#4a2b33}
+#letter{position:fixed;z-index:6;width:min(90vw,480px);max-height:82vh;max-height:82dvh;overflow:auto;background:radial-gradient(circle,#fffdf8 60%,#fbeede);border-radius:14px;padding:46px 30px 28px;box-shadow:0 20px 60px #000a,inset 0 0 0 8px #fffdf8,inset 0 0 0 10px #e7b7a8;display:none;animation:pop .7s;color:#4a2b33}
 #letter h1{text-align:center;font-size:clamp(34px,10vw,46px);color:#c2557a;line-height:1.1}
 .tim{text-align:center;color:#d98aa3;margin:4px 0 14px}
-.goc{position:absolute;width:88px;pointer-events:none}.goc svg{display:block;width:100%}
-.tl{top:10px;left:10px;opacity:.9}.br{bottom:10px;right:10px;rotate:180deg}
+.goc{width:88px;pointer-events:none}.goc svg{display:block;width:100%}
+.tl{position:absolute;top:10px;left:10px;opacity:.9}
+.br{position:relative;margin-left:auto;margin-top:-72px;rotate:180deg;opacity:.9}
 #letter h1,.tim{position:relative}
 @keyframes pop{from{transform:translateY(30vh) scale(.3);opacity:0}}
-#text{white-space:pre-wrap;font-size:23px;line-height:36px;color:#4a2b33;background:repeating-linear-gradient(transparent 0 35px,#efd3cc 35px 36px);background-attachment:local}
+#text{white-space:pre-wrap;font-size:23px;line-height:36px;color:#4a2b33;background:repeating-linear-gradient(transparent 0 35px,#efd3cc 35px 36px);background-attachment:local;padding-bottom:24px}
 .roi{position:fixed;top:-160px;pointer-events:none;white-space:nowrap;animation:roi linear forwards}
 img.roi{width:90px;height:110px;object-fit:cover;border:6px solid #fff;border-bottom-width:18px;box-shadow:0 6px 14px #0006}
 @keyframes roi{from{transform:translateY(0) rotate(var(--a))}to{transform:translateY(calc(100vh + 320px)) rotate(var(--b))}}
@@ -101,7 +102,11 @@ body::before,.over::before{content:"";position:fixed;inset:0;pointer-events:none
 <div id="env" role="button" tabindex="0" aria-label="Mở bao thư">
   <div class="back"></div><div id="note">Gửi bạn như iu dấu 💌</div><div class="front"></div><div class="flap"></div><div class="seal">🐉</div>
 </div>
-<div id="letter"><div class="goc tl"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M36 22q10-10 22 0q-12 10-22 0z" fill="#8fb98a" transform="rotate(-10 36 22)"/><path d="M58 16q10-10 22 0q-12 10-22 0z" fill="#8fb98a" transform="rotate(15 58 16)"/><path d="M22 36q10-10 22 0q-12 10-22 0z" fill="#8fb98a" transform="rotate(100 22 36)"/><path d="M16 58q10-10 22 0q-12 10-22 0z" fill="#8fb98a" transform="rotate(75 16 58)"/><path d="M34 34q10-10 22 0q-12 10-22 0z" fill="#8fb98a" transform="rotate(45 34 34)"/><ellipse cx="23" cy="14" rx="6" ry="9" fill="#f4a0bb" transform="rotate(0 23 23)"/><ellipse cx="23" cy="14" rx="6" ry="9" fill="#f4a0bb" transform="rotate(72 23 23)"/><ellipse cx="23" cy="14" rx="6" ry="9" fill="#f4a0bb" transform="rotate(144 23 23)"/><ellipse cx="23" cy="14" rx="6" ry="9" fill="#f4a0bb" transform="rotate(216 23 23)"/><ellipse cx="23" cy="14" rx="6" ry="9" fill="#f4a0bb" transform="rotate(288 23 23)"/><circle cx="23" cy="23" r="5" fill="#ffd35c"/><ellipse cx="68" cy="10" rx="6" ry="9" fill="#f9c3d3" transform="rotate(0 68 19)"/><ellipse cx="68" cy="10" rx="6" ry="9" fill="#f9c3d3" transform="rotate(72 68 19)"/><ellipse cx="68" cy="10" rx="6" ry="9" fill="#f9c3d3" transform="rotate(144 68 19)"/><ellipse cx="68" cy="10" rx="6" ry="9" fill="#f9c3d3" transform="rotate(216 68 19)"/><ellipse cx="68" cy="10" rx="6" ry="9" fill="#f9c3d3" transform="rotate(288 68 19)"/><circle cx="68" cy="19" r="5" fill="#ffd35c"/><ellipse cx="19" cy="59" rx="6" ry="9" fill="#f9c3d3" transform="rotate(0 19 68)"/><ellipse cx="19" cy="59" rx="6" ry="9" fill="#f9c3d3" transform="rotate(72 19 68)"/><ellipse cx="19" cy="59" rx="6" ry="9" fill="#f9c3d3" transform="rotate(144 19 68)"/><ellipse cx="19" cy="59" rx="6" ry="9" fill="#f9c3d3" transform="rotate(216 19 68)"/><ellipse cx="19" cy="59" rx="6" ry="9" fill="#f9c3d3" transform="rotate(288 19 68)"/><circle cx="19" cy="68" r="5" fill="#ffd35c"/></svg></div><div class="goc br"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M36 22q10-10 22 0q-12 10-22 0z" fill="#8fb98a" transform="rotate(-10 36 22)"/><path d="M58 16q10-10 22 0q-12 10-22 0z" fill="#8fb98a" transform="rotate(15 58 16)"/><path d="M22 36q10-10 22 0q-12 10-22 0z" fill="#8fb98a" transform="rotate(100 22 36)"/><path d="M16 58q10-10 22 0q-12 10-22 0z" fill="#8fb98a" transform="rotate(75 16 58)"/><path d="M34 34q10-10 22 0q-12 10-22 0z" fill="#8fb98a" transform="rotate(45 34 34)"/><ellipse cx="23" cy="14" rx="6" ry="9" fill="#f4a0bb" transform="rotate(0 23 23)"/><ellipse cx="23" cy="14" rx="6" ry="9" fill="#f4a0bb" transform="rotate(72 23 23)"/><ellipse cx="23" cy="14" rx="6" ry="9" fill="#f4a0bb" transform="rotate(144 23 23)"/><ellipse cx="23" cy="14" rx="6" ry="9" fill="#f4a0bb" transform="rotate(216 23 23)"/><ellipse cx="23" cy="14" rx="6" ry="9" fill="#f4a0bb" transform="rotate(288 23 23)"/><circle cx="23" cy="23" r="5" fill="#ffd35c"/><ellipse cx="68" cy="10" rx="6" ry="9" fill="#f9c3d3" transform="rotate(0 68 19)"/><ellipse cx="68" cy="10" rx="6" ry="9" fill="#f9c3d3" transform="rotate(72 68 19)"/><ellipse cx="68" cy="10" rx="6" ry="9" fill="#f9c3d3" transform="rotate(144 68 19)"/><ellipse cx="68" cy="10" rx="6" ry="9" fill="#f9c3d3" transform="rotate(216 68 19)"/><ellipse cx="68" cy="10" rx="6" ry="9" fill="#f9c3d3" transform="rotate(288 68 19)"/><circle cx="68" cy="19" r="5" fill="#ffd35c"/><ellipse cx="19" cy="59" rx="6" ry="9" fill="#f9c3d3" transform="rotate(0 19 68)"/><ellipse cx="19" cy="59" rx="6" ry="9" fill="#f9c3d3" transform="rotate(72 19 68)"/><ellipse cx="19" cy="59" rx="6" ry="9" fill="#f9c3d3" transform="rotate(144 19 68)"/><ellipse cx="19" cy="59" rx="6" ry="9" fill="#f9c3d3" transform="rotate(216 19 68)"/><ellipse cx="19" cy="59" rx="6" ry="9" fill="#f9c3d3" transform="rotate(288 19 68)"/><circle cx="19" cy="68" r="5" fill="#ffd35c"/></svg></div><h1>Happy Birthday</h1><p class="tim">— 🐉 —</p><div id="text"></div></div>
+<div id="letter">
+  <div class="goc tl"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M36 22q10-10 22 0q-12 10-22 0z" fill="#8fb98a" transform="rotate(-10 36 22)"/><path d="M58 16q10-10 22 0q-12 10-22 0z" fill="#8fb98a" transform="rotate(15 58 16)"/><path d="M22 36q10-10 22 0q-12 10-22 0z" fill="#8fb98a" transform="rotate(100 22 36)"/><path d="M16 58q10-10 22 0q-12 10-22 0z" fill="#8fb98a" transform="rotate(75 16 58)"/><path d="M34 34q10-10 22 0q-12 10-22 0z" fill="#8fb98a" transform="rotate(45 34 34)"/><ellipse cx="23" cy="14" rx="6" ry="9" fill="#f4a0bb" transform="rotate(0 23 23)"/><ellipse cx="23" cy="14" rx="6" ry="9" fill="#f4a0bb" transform="rotate(72 23 23)"/><ellipse cx="23" cy="14" rx="6" ry="9" fill="#f4a0bb" transform="rotate(144 23 23)"/><ellipse cx="23" cy="14" rx="6" ry="9" fill="#f4a0bb" transform="rotate(216 23 23)"/><ellipse cx="23" cy="14" rx="6" ry="9" fill="#f4a0bb" transform="rotate(288 23 23)"/><circle cx="23" cy="23" r="5" fill="#ffd35c"/><ellipse cx="68" cy="10" rx="6" ry="9" fill="#f9c3d3" transform="rotate(0 68 19)"/><ellipse cx="68" cy="10" rx="6" ry="9" fill="#f9c3d3" transform="rotate(72 68 19)"/><ellipse cx="68" cy="10" rx="6" ry="9" fill="#f9c3d3" transform="rotate(144 68 19)"/><ellipse cx="68" cy="10" rx="6" ry="9" fill="#f9c3d3" transform="rotate(216 68 19)"/><ellipse cx="68" cy="10" rx="6" ry="9" fill="#f9c3d3" transform="rotate(288 68 19)"/><circle cx="68" cy="19" r="5" fill="#ffd35c"/><ellipse cx="19" cy="59" rx="6" ry="9" fill="#f9c3d3" transform="rotate(0 19 68)"/><ellipse cx="19" cy="59" rx="6" ry="9" fill="#f9c3d3" transform="rotate(72 19 68)"/><ellipse cx="19" cy="59" rx="6" ry="9" fill="#f9c3d3" transform="rotate(144 19 68)"/><ellipse cx="19" cy="59" rx="6" ry="9" fill="#f9c3d3" transform="rotate(216 19 68)"/><ellipse cx="19" cy="59" rx="6" ry="9" fill="#f9c3d3" transform="rotate(288 19 68)"/><circle cx="19" cy="68" r="5" fill="#ffd35c"/></svg></div>
+  <h1>Happy Birthday</h1><p class="tim">— 🐉 —</p><div id="text"></div>
+  <div class="goc br"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M36 22q10-10 22 0q-12 10-22 0z" fill="#8fb98a" transform="rotate(-10 36 22)"/><path d="M58 16q10-10 22 0q-12 10-22 0z" fill="#8fb98a" transform="rotate(15 58 16)"/><path d="M22 36q10-10 22 0q-12 10-22 0z" fill="#8fb98a" transform="rotate(100 22 36)"/><path d="M16 58q10-10 22 0q-12 10-22 0z" fill="#8fb98a" transform="rotate(75 16 58)"/><path d="M34 34q10-10 22 0q-12 10-22 0z" fill="#8fb98a" transform="rotate(45 34 34)"/><ellipse cx="23" cy="14" rx="6" ry="9" fill="#f4a0bb" transform="rotate(0 23 23)"/><ellipse cx="23" cy="14" rx="6" ry="9" fill="#f4a0bb" transform="rotate(72 23 23)"/><ellipse cx="23" cy="14" rx="6" ry="9" fill="#f4a0bb" transform="rotate(144 23 23)"/><ellipse cx="23" cy="14" rx="6" ry="9" fill="#f4a0bb" transform="rotate(216 23 23)"/><ellipse cx="23" cy="14" rx="6" ry="9" fill="#f4a0bb" transform="rotate(288 23 23)"/><circle cx="23" cy="23" r="5" fill="#ffd35c"/><ellipse cx="68" cy="10" rx="6" ry="9" fill="#f9c3d3" transform="rotate(0 68 19)"/><ellipse cx="68" cy="10" rx="6" ry="9" fill="#f9c3d3" transform="rotate(72 68 19)"/><ellipse cx="68" cy="10" rx="6" ry="9" fill="#f9c3d3" transform="rotate(144 68 19)"/><ellipse cx="68" cy="10" rx="6" ry="9" fill="#f9c3d3" transform="rotate(216 68 19)"/><ellipse cx="68" cy="10" rx="6" ry="9" fill="#f9c3d3" transform="rotate(288 68 19)"/><circle cx="68" cy="19" r="5" fill="#ffd35c"/><ellipse cx="19" cy="59" rx="6" ry="9" fill="#f9c3d3" transform="rotate(0 19 68)"/><ellipse cx="19" cy="59" rx="6" ry="9" fill="#f9c3d3" transform="rotate(72 19 68)"/><ellipse cx="19" cy="59" rx="6" ry="9" fill="#f9c3d3" transform="rotate(144 19 68)"/><ellipse cx="19" cy="59" rx="6" ry="9" fill="#f9c3d3" transform="rotate(216 19 68)"/><ellipse cx="19" cy="59" rx="6" ry="9" fill="#f9c3d3" transform="rotate(288 19 68)"/><circle cx="19" cy="68" r="5" fill="#ffd35c"/></svg></div>
+</div>
 <p id="hint">Chạm để mở bao thư</p>
 <div class="over" id="banh">
   <p>Nhắm mắt ước một điều,<br>rồi chạm từng ngọn nến để thổi nhé</p>
@@ -142,7 +147,7 @@ function drop(){
     else{el.textContent=pick(CHU);el.style.cssText=`color:hsl(${Math.random()*360} 75% 42%);text-shadow:0 0 6px #fff;font-size:${20+Math.random()*14}px;font-weight:700`;}}
   el.classList.add('roi');
   el.style.left=Math.random()*85+'vw';
-  el.style.zIndex=1; // rơi phía sau thư để dễ đọc
+  el.style.zIndex=1;
   el.style.animationDuration=4+Math.random()*4+'s';
   el.style.setProperty('--a',Math.random()*40-20+'deg');
   el.style.setProperty('--b',Math.random()*80-40+'deg');
@@ -151,7 +156,6 @@ function drop(){
 }
 function rain(){setInterval(drop,260);setTimeout(()=>$('more').hidden=false,3000);}
 
-// Nhạc: ưu tiên file nhac.mp3, không có thì chơi Happy Birthday kiểu hộp nhạc có đệm
 let ac,out,song,dang=false;
 function not(freq,t,dai,to){
   [[1,1],[2,.25],[3,.08]].forEach(([h,v])=>{
@@ -167,7 +171,7 @@ function hopNhac(){
     const d=parseFloat(n.slice(1));not(F[n[0]]*2,t0+beat*B,d*B+1.2,.12);beat+=d;
   });
   const C=[130.8,164.8,196],G=[98,123.5,146.8],Fa=[87.3,110,130.8];
-  [C,G,G,C,C,Fa,C,C].forEach((h,i)=>{ // đệm hợp âm rải, mỗi ô 3 phách
+  [C,G,G,C,C,Fa,C,C].forEach((h,i)=>{
     [h[0],h[1]*2,h[2]*2].forEach((f,k)=>not(f,t0+(1+i*3+k)*B,2,.09));
   });
   song=setTimeout(hopNhac,(beat+2)*B*1000);
@@ -179,7 +183,7 @@ function music(){
   mp3.play().catch(()=>{
     if(!dang)return;
     out=ac.createGain();out.connect(ac.destination);
-    const tre=ac.createDelay(),lai=ac.createGain();tre.delayTime.value=.28;lai.gain.value=.25; // tiếng vang
+    const tre=ac.createDelay(),lai=ac.createGain();tre.delayTime.value=.28;lai.gain.value=.25;
     out.connect(tre).connect(lai).connect(tre);lai.connect(ac.destination);
     hopNhac();
   });
@@ -201,7 +205,7 @@ for(let i=0;i<5;i++){
   b.onclick=()=>{if(b.classList.contains('tat'))return;b.classList.add('tat');if(--con===0){music();setTimeout(()=>$('banh').hidden=true,1500);}};
   $('candles').append(b);
 }
-const HINH=[[50,28],[72,13],[91,35],[73,63],[50,86],[27,63],[9,35],[28,13]]; // hình trái tim
+const HINH=[[50,28],[72,13],[91,35],[73,63],[50,86],[27,63],[9,35],[28,13]];
 const sao=HINH.slice(0,LOI_CHUC.length);
 document.querySelector('#troi path').setAttribute('d','M'+sao.map(p=>p.join(' ')).join('L')+'Z');
 let sang=0;
